@@ -1,4 +1,88 @@
-const newsItems = [
+const defaultNewsItems = [
+    {
+        id: 140,
+        title: {
+            ru: 'Лица лицея: Кирилл Самохвалов',
+            ro: 'Fețele liceului: Kirill Samohvalov'
+        },
+        excerpt: {
+            ru: 'Знакомьтесь с нашими лучшими! Кирилл (12А) — призер олимпиад, успешно сдал Cambridge и Certiport и освобожден от BAC по румынскому.',
+            ro: 'Faceți cunoștință cu cei mai buni! Kirill (12A) — premiant al olimpiadelor, a susținut Cambridge și Certiport și este scutit de BAC la română.'
+        },
+        date: '18.03.2026',
+        image: 'image/news_kirill_140.jpg',
+        link: 'https://t.me/newDCantemira/140'
+    },
+    {
+        id: 136,
+        title: {
+            ru: 'Наши — в финале Tekwill Junior Ambassadors 2026🏆',
+            ro: 'Ai noștri — în finala Tekwill Junior Ambassadors 2026🏆'
+        },
+        excerpt: {
+            ru: 'Андрей Повар стал абсолютным победителем среди учеников 10–12 классов Республики Молдова. Гордимся!',
+            ro: 'Andrei Povar a devenit câștigătorul absolut printre elevii claselor 10–12 din Republica Moldova. Suntem mândri!'
+        },
+        date: '15.03.2026',
+        image: 'image/news_tekwill_winners.jpg',
+        link: 'https://t.me/newDCantemira/136'
+    },
+    {
+        id: 133,
+        title: {
+            ru: 'Гордость лицея — наши математики!',
+            ro: 'Mândria liceului — matematicienii noștri!'
+        },
+        excerpt: {
+            ru: 'Артём Годованчук (2-е место) и Андрей Повар (3-е место) стали призерами Республиканской Олимпиады по математике и информатике.',
+            ro: 'Artem Godovanciuc (locul 2) și Andrei Povar (locul 3) au devenit premianți ai Olimpiadei Republicane de matematică și informatică.'
+        },
+        date: '10.03.2026',
+        image: 'image/news_olympiad_133.jpg',
+        link: 'https://t.me/newDCantemira/133'
+    },
+    {
+        id: 129,
+        title: {
+            ru: 'Рок-бэнд «Перемена» — серебряные призеры!',
+            ro: 'Rock-band «Peremena» — premianți cu argint!'
+        },
+        excerpt: {
+            ru: 'Наша группа заняла II место в конкурсе «Гимн молодёжи» в рамках масштабного проекта «Бельцы — столица молодёжи 2026».',
+            ro: 'Trupa noastră a ocupat locul II la concursul „Imnul tineretului” în cadrul proiectului „Bălți – capitala tineretului 2026”.'
+        },
+        date: '02.03.2026',
+        image: 'image/news_peremena_131.jpg',
+        link: 'https://t.me/newDCantemira/129'
+    },
+    {
+        id: 117,
+        title: {
+            ru: '🏆 Победа в игре «Что? Где? Когда?»',
+            ro: '🏆 Victorie la jocul „Ce? Unde? Când?”'
+        },
+        excerpt: {
+            ru: 'Команда лицеистов под руководством Анны Валерьевны Сивун заняла I место в городской интеллектуальной игре. Гордимся нашими эрудитами!',
+            ro: 'Echipa de liceeni, sub conducerea de Anna Sivun, a ocupat locul I la jocul intelectual orășenesc. Suntem mândri de erudiții noștri!'
+        },
+        date: '21.02.2026',
+        image: 'image/news_intellectual_117.png',
+        link: 'https://t.me/newDCantemira/117'
+    },
+    {
+        id: 109,
+        title: {
+            ru: 'Учебный день в Парламенте РМ',
+            ro: 'O zi de studiu la Parlamentul RM'
+        },
+        excerpt: {
+            ru: 'Лицеисты посетили Парламент Республики Молдова в рамках проекта "Legea pentru Tineri", обсудив идеи молодежных инициатив.',
+            ro: 'Liceenii au vizitat Parlamentul Republicii Moldova în cadrul proiectului „Legea pentru Tineri”, discutând idei de inițiative pentru tineret.'
+        },
+        date: '20.02.2026',
+        image: 'image/news_parliament_109.png',
+        link: 'https://t.me/newDCantemira/109'
+    },
     {
         image: 'image/photo_2026-02-20_22-24-50.jpg',
         title: {
@@ -60,6 +144,8 @@ const newsItems = [
         date: '15.01.2024'
     }
 ];
+
+const newsItems = typeof window !== 'undefined' && window.newsItems ? window.newsItems : defaultNewsItems;
 
 const teachersData = {
     administration: [
@@ -162,6 +248,62 @@ const teachersData = {
 
 const achievementsData = [
     {
+        pride: true,
+        image: 'image/news_ksenia_142.jpg',
+        title: {
+            ru: 'Наша гордость: Ксения Боровецкая',
+            ro: 'Mândria noastră: Ksenia Borovețkaia'
+        },
+        description: {
+            ru: 'Успешно сданы Кембриджский экзамен и румынский язык. Первые места на олимпиадах, потрясающий вокал и стабильно высокие результаты!',
+            ro: 'A susținut cu succes examenul Cambridge și cel de limbă română. Locuri de frunte la olimpiade, o voce uimitoare și rezultate constant înalte!'
+        },
+        date: 'Март 2026',
+        link: 'https://t.me/newDCantemira/142'
+    },
+    {
+        pride: true,
+        image: 'image/news_tekwill_winners.jpg',
+        title: {
+            ru: 'Наша гордость: Андрей Повар',
+            ro: 'Mândria noastră: Andrei Povar'
+        },
+        description: {
+            ru: 'Победитель Tekwill Junior Ambassadors 2026. Андрей занял 1-е место среди учеников 10-12 классов всей страны.',
+            ro: 'Câștigătorul Tekwill Junior Ambassadors 2026. Andrei a ocupat locul 1 printre elevii claselor 10-12 din toată țara.'
+        },
+        date: '2026',
+        link: 'https://t.me/newDCantemira/136'
+    },
+    {
+        pride: true,
+        image: 'image/news_kirill_140.jpg',
+        title: {
+            ru: 'Лица лицея: Кирилл Самохвалов',
+            ro: 'Fețele liceului: Kirill Samohvalov'
+        },
+        description: {
+            ru: 'Выдающиеся успехи в учебе: освобождение от BAC по румынскому языку и международные сертификаты Cambridge и Certiport.',
+            ro: 'Succese deosebite în studii: scutire de BAC la limba română și certificate internaționale Cambridge și Certiport.'
+        },
+        date: '2026',
+        link: 'https://t.me/newDCantemira/140'
+    },
+    {
+        pride: true,
+        image: 'image/news_olympiad_133.jpg',
+        title: {
+            ru: 'Призеры Республиканской Олимпиады',
+            ro: 'Premiații Olimpiadei Republicane'
+        },
+        description: {
+            ru: 'Артём Годованчук (II место) и Андрей Повар (III место) достойно представили лицей на республиканском уровне по математике.',
+            ro: 'Artem Godovanciuc (locul II) și Andrei Povar (locul III) au reprezentat cu demnitate liceul la nivel republican la matematică.'
+        },
+        date: '2026',
+        link: 'https://t.me/newDCantemira/133'
+    },
+    {
         image: 'image/IMG_20260220_200214.jpg',
         title: {
             ru: 'Успех на национальном уровне (2025)',
@@ -220,6 +362,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const langSelector = document.querySelector('.language-selector');
     const langCurrent = document.querySelector('[data-current-lang]');
     const langOptions = document.querySelectorAll('[data-lang-option]');
+    const heroButton = document.querySelector('.hero-button');
     const carouselTrack = document.querySelector('.carousel-track');
     const carouselDots = document.querySelector('.carousel-indicators');
     const prevBtn = document.querySelector('.carousel-prev');
@@ -275,7 +418,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function createCarouselCard(item) {
-        const card = document.createElement('div');
+        const card = document.createElement('a');
         card.className = 'news-card';
         const imgUrl = imgPrefix + item.image;
         const bgImage = item.image ? `style="background-image:url('${imgUrl}');"` : '';
@@ -285,7 +428,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <h3 class="news-title">${item.title[currentLang]}</h3>
                 <p class="news-excerpt">${item.excerpt[currentLang]}</p>
                 <span class="news-meta">${item.date}</span>
-                <a href="" class="news-link" data-dynamic-readmore>${t('news.readMore', 'Читать далее →')}</a>
+                <span class="news-link">${t('news.readMore', 'Читать далее →')}</span>
             </div>
         `;
         return card;
@@ -295,20 +438,43 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!carouselTrack || !carouselDots || !prevBtn || !nextBtn) return;
         carouselTrack.innerHTML = '';
         carouselDots.innerHTML = '';
+
         newsItems.forEach((item, index) => {
-            const card = createCarouselCard(item);
-            const readMore = card.querySelector('[data-dynamic-readmore]');
-            if (readMore) readMore.setAttribute('href', baseNewsHref);
-            carouselTrack.appendChild(card);
             const dot = document.createElement('span');
             dot.className = `carousel-dot${index === 0 ? ' active' : ''}`;
             dot.dataset.index = String(index);
             carouselDots.appendChild(dot);
         });
+
+        const lastItem = newsItems[newsItems.length - 1];
+        const lastClone = createCarouselCard(lastItem);
+        lastClone.setAttribute('href', lastItem.link || baseNewsHref);
+        if (lastItem.link) lastClone.setAttribute('target', '_blank');
+        carouselTrack.appendChild(lastClone);
+
+        newsItems.forEach((item) => {
+            const card = createCarouselCard(item);
+            card.setAttribute('href', item.link || baseNewsHref);
+            if (item.link) card.setAttribute('target', '_blank');
+            carouselTrack.appendChild(card);
+        });
+
+        const firstItem = newsItems[0];
+        const firstClone = createCarouselCard(firstItem);
+        firstClone.setAttribute('href', firstItem.link || baseNewsHref);
+        if (firstItem.link) firstClone.setAttribute('target', '_blank');
+        carouselTrack.appendChild(firstClone);
+
         newsCards = Array.from(carouselTrack.querySelectorAll('.news-card'));
-        currentIndex = 0;
+
+        currentIndex = 1;
         attachDotHandlers();
+
+        carouselTrack.style.transition = 'none';
         updateCarousel();
+        setTimeout(() => {
+            carouselTrack.style.transition = 'transform 0.5s ease';
+        }, 50);
     }
 
     function updateCarousel() {
@@ -317,17 +483,17 @@ document.addEventListener('DOMContentLoaded', () => {
         const translateX = -currentIndex * cardWidth;
         carouselTrack.style.transform = `translateX(${translateX}px)`;
 
-        const maxIndex = newsCards.length - 1;
-
-        // прячем кнопки если конец списка
-        prevBtn.style.opacity = currentIndex === 0 ? "0.5" : "1";
-        prevBtn.disabled = currentIndex === 0;
-
-        nextBtn.style.opacity = currentIndex >= maxIndex ? '0.5' : '1';
-        nextBtn.disabled = currentIndex >= maxIndex;
+        let dotIndex;
+        if (currentIndex === 0) {
+            dotIndex = newsItems.length - 1;
+        } else if (currentIndex === newsCards.length - 1) {
+            dotIndex = 0;
+        } else {
+            dotIndex = currentIndex - 1;
+        }
 
         carouselDots.querySelectorAll('.carousel-dot').forEach((dot, idx) => {
-            if (idx === currentIndex) {
+            if (idx === dotIndex) {
                 dot.classList.add('active');
             } else {
                 dot.classList.remove('active');
@@ -338,7 +504,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function attachDotHandlers() {
         carouselDots.querySelectorAll('.carousel-dot').forEach((dot) => {
             dot.addEventListener('click', () => {
-                currentIndex = Number(dot.dataset.index);
+                currentIndex = Number(dot.dataset.index) + 1;
                 updateCarousel();
             });
         });
@@ -348,8 +514,11 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!newsGrid) return;
         newsGrid.innerHTML = '';
         newsItems.forEach((item) => {
-            const card = document.createElement('article');
+            const card = document.createElement('a');
             card.className = 'news-card-grid';
+            card.href = item.link || baseNewsHref;
+            if (item.link) card.target = '_blank';
+
             const image = document.createElement('div');
             image.className = 'news-thumb';
             image.style.backgroundImage = `url('${imgPrefix + item.image}')`;
@@ -365,15 +534,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const meta = document.createElement('span');
             meta.className = 'news-meta';
             meta.textContent = item.date;
-            const link = document.createElement('a');
-            link.className = 'news-link';
-            link.href = '#'; // ссылка на новость 
-            link.textContent = t('news.readMore', 'Читать далее →');
+            const linkIndicator = document.createElement('span');
+            linkIndicator.className = 'news-link';
+            linkIndicator.textContent = t('news.readMore', 'Читать далее →');
 
             body.appendChild(title);
             body.appendChild(excerpt);
             body.appendChild(meta);
-            body.appendChild(link);
+            body.appendChild(linkIndicator);
 
             card.appendChild(image);
             card.appendChild(body);
@@ -396,12 +564,11 @@ document.addEventListener('DOMContentLoaded', () => {
     function smoothScrollToAnchor(hash) {
         if (!hash) return;
 
-        var targetId = hash.substring(1); // убираем #
+        var targetId = hash.substring(1);
         var targetElement = document.getElementById(targetId);
 
         if (targetElement) {
-            // 80 это высота шапки, можно потом вычислять динамически
-            var headerHeight = 80;
+            var headerHeight = 0;
             var pos = targetElement.getBoundingClientRect().top + window.pageYOffset - headerHeight;
 
             window.scrollTo({
@@ -412,17 +579,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function handleAnchorLinks() {
-        // Handle clicks on anchor links
         document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
             anchor.addEventListener('click', function (e) {
                 const href = this.getAttribute('href');
 
-                // Skip empty hash or just #
                 if (!href || href === '#' || href === '#!') {
                     return;
                 }
 
-                // Check if target is on the same page
                 const targetId = href.substring(1);
                 const targetElement = document.getElementById(targetId);
 
@@ -430,12 +594,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     e.preventDefault();
                     smoothScrollToAnchor(href);
 
-                    // Close mobile menu if open
                     if (window.innerWidth <= 768) {
                         closeMenu();
                     }
 
-                    // Update URL without jumping
                     if (history.pushState) {
                         history.pushState(null, null, href);
                     }
@@ -443,7 +605,6 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        // Handle anchor links in URL on page load
         if (window.location.hash) {
             setTimeout(() => {
                 smoothScrollToAnchor(window.location.hash);
@@ -498,23 +659,47 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Кнопки карусели
+    let isTransitioning = false;
+
     if (prevBtn) {
         prevBtn.addEventListener('click', () => {
-            if (currentIndex > 0) {
-                currentIndex -= 1;
-                updateCarousel();
-            }
+            if (isTransitioning) return;
+            currentIndex -= 1;
+            updateCarousel();
+            checkLoop();
         });
     }
 
     if (nextBtn) {
         nextBtn.addEventListener('click', () => {
-            if (currentIndex < newsItems.length - 1) {
-                currentIndex += 1;
-                updateCarousel();
-            }
+            if (isTransitioning) return;
+            currentIndex += 1;
+            updateCarousel();
+            checkLoop();
         });
+    }
+
+    function checkLoop() {
+        isTransitioning = true;
+        setTimeout(() => {
+            isTransitioning = false;
+            if (currentIndex === newsCards.length - 1) {
+                carouselTrack.style.transition = 'none';
+                currentIndex = 1;
+                updateCarousel();
+                setTimeout(() => {
+                    carouselTrack.style.transition = 'transform 0.5s ease';
+                }, 50);
+            }
+            if (currentIndex === 0) {
+                carouselTrack.style.transition = 'none';
+                currentIndex = newsCards.length - 2;
+                updateCarousel();
+                setTimeout(() => {
+                    carouselTrack.style.transition = 'transform 0.5s ease';
+                }, 50);
+            }
+        }, 500);
     }
 
     function renderTeachers() {
@@ -552,7 +737,6 @@ document.addEventListener('DOMContentLoaded', () => {
         card.className = 'teacher-card';
         const photo = document.createElement('div');
         photo.className = 'teacher-photo';
-        // путь в данных уже имеет ../ так что надо аккуратнее
         var finalPhotoPath = teacher.photo;
         if (!isSubPage && finalPhotoPath.startsWith('../')) {
             finalPhotoPath = finalPhotoPath.substring(3);
@@ -583,13 +767,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function renderAchievements() {
+        const prideGrid = document.getElementById('pride-grid');
         const achievementsGrid = document.getElementById('achievements-grid');
-        if (!achievementsGrid) return;
+        if (!prideGrid && !achievementsGrid) return;
 
-        achievementsGrid.innerHTML = '';
+        if (prideGrid) prideGrid.innerHTML = '';
+        if (achievementsGrid) achievementsGrid.innerHTML = '';
         achievementsData.forEach((achievement) => {
-            const card = document.createElement('article');
+            const card = document.createElement(achievement.link ? 'a' : 'article');
             card.className = 'achievement-card';
+            if (achievement.link) {
+                card.href = achievement.link;
+                card.target = '_blank';
+            }
+
             const image = document.createElement('div');
             image.className = 'achievement-image';
             image.style.backgroundImage = `url('${imgPrefix + achievement.image}')`;
@@ -612,11 +803,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
             card.appendChild(image);
             card.appendChild(content);
-            achievementsGrid.appendChild(card);
+
+            if (achievement.pride && prideGrid) {
+                prideGrid.appendChild(card);
+            } else if (!achievement.pride && achievementsGrid) {
+                achievementsGrid.appendChild(card);
+            }
         });
     }
 
-    // Initialize anchor link handling
     handleAnchorLinks();
 
     function initScrollReveal() {
@@ -637,10 +832,35 @@ document.addEventListener('DOMContentLoaded', () => {
         revealElements.forEach(el => observer.observe(el));
     }
 
-    // ПЕРВАЯ ОТРИСОВКА
     setLang(currentLang, true);
-    // Инициализация анимаций при скролле
     initScrollReveal();
+
+    if (heroButton) {
+        heroButton.addEventListener('click', () => {
+            window.location.href = 'pages/achievements.html';
+        });
+    }
+
+    const scrollToTopBtn = document.getElementById('scrollToTop');
+    if (scrollToTopBtn) {
+        const toggleButton = () => {
+            if (window.scrollY > 400) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        };
+
+        window.addEventListener('scroll', toggleButton, { passive: true });
+        toggleButton();
+
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    }
 
     const receptionForm = document.getElementById('reception-form');
     const receptionTableContainer = document.getElementById('reception-table-container');

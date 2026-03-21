@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О школе — ТЛ им. Дмитрия Кантемира</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" type="image/png" href="../image/icon%20cantemir.png">
+    <script src="../js/translations.js" defer></script>
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="../index.html" class="logo-link" aria-label="На главную">
+                    <img src="../image/icon%20cantemir.png" alt="Логотип ТЛ им. Дмитрия Кантемира" class="logo-img">
+                </a>
+            </div>
+            <nav class="nav">
+                <a href="about.html" class="nav-link active" data-i18n="nav.about">О школе</a>
+                <a href="news.html" class="nav-link" data-i18n="nav.news">Новости</a>
+                <a href="teachers.html" class="nav-link" data-i18n="nav.teachers">Учителя</a>
+                <a href="achievements.html" class="nav-link" data-i18n="nav.achievements">Достижения</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a>
+                <div class="language-selector">
+                    <div class="lang-current" data-current-lang>RU</div>
+                    <svg class="chevron-icon" width="12" height="8" viewBox="0 0 12 8" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 1L6 6L11 1" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <div class="lang-dropdown">
+                        <button class="lang-option" data-lang-option="ru" type="button">RU</button>
+                        <button class="lang-option" data-lang-option="ro" type="button">RO</button>
+                    </div>
+                </div>
+            </nav>
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- HERO -->
+        <section class="page-hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <h1 class="page-hero-title" data-i18n="aboutPage.title">О школе</h1>
+                <p class="page-hero-subtitle" data-i18n="aboutPage.subtitle">История, традиции и ценности лицея им. Дмитрия Кантемира</p>
+            </div>
+        </section>
+
+        <!-- INTRO -->
+        <section class="about-intro reveal">
+            <div class="container">
+                <div class="about-intro-content">
+                    <div class="about-intro-text">
+                        <h2 class="about-section-title" data-i18n="aboutPage.historyTitle">60 лет традиций</h2>
+                        <p data-i18n="aboutPage.historyText1">Лицей им. Дмитрия Кантемира — школа с глубокими традициями.
+                            История школы насчитывает более 60 лет, и во все времена на первом месте была и остаётся учёба.
+                            На протяжении десятилетий лицей занимает лидирующие позиции в показателях успеваемости.</p>
+                        <p data-i18n="aboutPage.historyText2">Каждый учитель считает своим долгом подготовить лучших учеников
+                            для участия в общегородских, республиканских и международных олимпиадах. Золотой фонд школы —
+                            учителя высшей дидактической категории, проработавшие более двух, а иногда и трёх десятилетий,
+                            выпустившие не одно поколение.</p>
+                    </div>
+                    <div class="about-intro-badge">
+                        <div class="about-badge-inner">
+                            <span class="about-badge-number">60+</span>
+                            <span class="about-badge-label" data-i18n="aboutPage.badgeLabel">лет истории</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PILLARS / FEATURES -->
+        <section class="about-features reveal">
+            <div class="container">
+                <h2 class="about-section-title about-section-title--center" data-i18n="aboutPage.featuresTitle">Чем мы гордимся</h2>
+                <div class="about-features-grid">
+
+                    <article class="about-feature-card">
+                        <h3 class="about-feature-title" data-i18n="aboutPage.f1Title">Углублённое изучение языков</h3>
+                        <p class="about-feature-text" data-i18n="aboutPage.f1Text">Английский — с 1 класса, немецкий
+                            или польский — с 5-го. Выпускники владеют 4 языками. Лицей по праву носит статус
+                            учебного заведения с углублённым изучением иностранных языков.</p>
+                    </article>
+
+                    <article class="about-feature-card">
+                        <h3 class="about-feature-title" data-i18n="aboutPage.f2Title">Олимпиады и конкурсы</h3>
+                        <p class="about-feature-text" data-i18n="aboutPage.f2Text">Ежегодно лицеисты завоёвывают
+                            призовые места на городских и республиканских олимпиадах. Участники международного
+                            конкурса FLEX уезжают учиться в США на год и возвращаются с богатым опытом.</p>
+                    </article>
+
+                    <article class="about-feature-card">
+                        <h3 class="about-feature-title" data-i18n="aboutPage.f3Title">Внешкольная жизнь</h3>
+                        <p class="about-feature-text" data-i18n="aboutPage.f3Text">Литературное кафе, клуб английского
+                            языка «Flash», танцевальный коллектив «Престиж», вокальный ансамбль, команда КВН,
+                            спортивные секции — лицей никогда не пустеет после уроков.</p>
+                    </article>
+
+                    <article class="about-feature-card">
+                        <h3 class="about-feature-title" data-i18n="aboutPage.f4Title">Школьный парламент</h3>
+                        <p class="about-feature-text" data-i18n="aboutPage.f4Text">Обучение основывается на принципах
+                            демократии и уважения к мнению учащихся. В лицее действует школьный Парламент, где
+                            каждый имеет право голоса. Такой подход формирует критически мыслящую личность.</p>
+                    </article>
+
+                    <article class="about-feature-card">
+                        <h3 class="about-feature-title" data-i18n="aboutPage.f5Title">Поступление в вузы</h3>
+                        <p class="about-feature-text" data-i18n="aboutPage.f5Text">Несмотря на обучение на русском
+                            языке, учащиеся без труда поступают в румынские и зарубежные вузы. Высокий уровень
+                            подготовки позволяет успешно сдавать BAC и международные экзамены.</p>
+                    </article>
+
+                    <article class="about-feature-card">
+                        <h3 class="about-feature-title" data-i18n="aboutPage.f6Title">Интеллектуальные игры</h3>
+                        <p class="about-feature-text" data-i18n="aboutPage.f6Text">Учащиеся достойно выступают на
+                            общегородских интеллектуальных конкурсах «Что? Где? Когда?» и «Брейн-ринг», а также
+                            соревнованиях по стрельбе общегородского уровня.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- DIRECTOR QUOTE -->
+        <section class="about-quote reveal">
+            <div class="container">
+                <blockquote class="about-blockquote">
+                    <p data-i18n="aboutPage.quote">«Директор лицея Мурзак А. Г. решила не только сохранить добрые традиции,
+                        но и уделяет большое значение изучению языков. Итогом этой работы становятся учащиеся,
+                        владеющие четырьмя языками.»</p>
+                    <cite data-i18n="aboutPage.quoteCite">— Из официального описания лицея</cite>
+                </blockquote>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <img src="../image/icon%20cantemir.png" alt="Логотип ТЛ им. Дмитрия Кантемир" class="footer-logo" loading="lazy">
+                <div class="footer-titles">
+                    <h2 class="school-name" data-i18n="footer.schoolName">ТЛ им. Дмитрия Кантемира</h2>
+                    <p class="school-city" data-i18n="footer.schoolCity">мун. Бэлць</p>
+                </div>
+            </div>
+            <div class="footer-right">
+                <h3 class="contacts-title" data-i18n="footer.contacts">Контакты</h3>
+                <div class="contacts-wrapper">
+                    <div class="contacts-column contacts-left">
+                        <a href="https://t.me/newDCantemira" target="_blank" class="contact-item">
+                            <span class="contact-icon telegram-icon">
+                                <img src="../image/telegram.svg" alt="Telegram" class="contact-icon-img" loading="lazy">
+                            </span>
+                            <span class="contact-text">@newDCantemira</span>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100057375074862" target="_blank" class="contact-item">
+                            <span class="contact-icon facebook-icon">
+                                <img src="../image/facebook.svg" alt="Facebook" class="contact-icon-img" loading="lazy">
+                            </span>
+                            <span class="contact-text">Лицей им Д. Кантемира</span>
+                        </a>
+                        <a href="https://www.instagram.com/d_cantemir/" target="_blank" class="contact-item">
+                            <span class="contact-icon instagram-icon">
+                                <img src="../image/insta.svg" alt="Instagram" class="contact-icon-img" loading="lazy">
+                            </span>
+                            <span class="contact-text">LT D. Cantemir Bălţi 🇷🇴</span>
+                        </a>
+                    </div>
+                    <div class="contacts-divider"></div>
+                    <div class="contacts-column contacts-right">
+                        <a href="tel:023123458" class="contact-item">
+                            <span class="contact-icon phone-icon">
+                                <img src="../image/phone.svg" alt="Phone" class="contact-icon-img" loading="lazy">
+                            </span>
+                            <span class="contact-text">0231 23 458</span>
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Strada+Sfântul+Nicolae+98a,+Bălți,+Moldova"
+                            target="_blank" class="contact-item">
+                            <span class="contact-icon location-icon">
+                                <img src="../image/location.svg" alt="Location" class="contact-icon-img" loading="lazy">
+                            </span>
+                            <span class="contact-text">str. Sfântul Nicolae 98a</span>
+                        </a>
+                        <a href="mailto:lt.dcantemir.balti@gmail.com" class="contact-item">
+                            <span class="contact-icon email-icon">
+                                <img src="../image/mail.svg" alt="Email" class="contact-icon-img" loading="lazy">
+                            </span>
+                            <span class="contact-text">lt.dcantemir.balti@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop" class="scroll-to-top" type="button" aria-label="Наверх">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 5L5 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 5V19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+    </button>
+</body>
+
+</html>
